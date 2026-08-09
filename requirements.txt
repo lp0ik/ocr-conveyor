@@ -1,0 +1,7 @@
+docling
+rapidocr-onnxruntime
+opencv-python-headless
+llama-index
+llama-index-llms-ollama
+pandas
+python-dotenv
