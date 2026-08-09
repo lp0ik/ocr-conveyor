@@ -160,21 +160,6 @@ OCR_LANG=eng
 
 The application does not require an API key when using local Ollama.
 
-## Important note about the prototype
-
-The original notebook used:
-
-```python
-OpenAILike(
-    api_base="https://ollama.com/v1",
-    ...
-)
-```
-
-which is an Ollama Cloud configuration. In this repository the default implementation uses the local Ollama endpoint instead, so the project matches the requirement of avoiding paid services.
-
-The original OCR prototype also configured `RapidOcrOptions` inside Docling. Therefore, this project describes the OCR layer as **RapidOCR through Docling**, rather than claiming that the code directly calls the PaddleOCR Python API.
-
 ## Project structure
 
 ```text
@@ -199,20 +184,3 @@ scientific-doc-ocr-llm/
 ├── requirements.txt
 └── README.md
 ```
-
-## Limitations
-
-- OCR quality depends on document scan quality and language support.
-- Formula recognition is dependent on Docling's formula enrichment pipeline.
-- LLM reports are generated from extracted Markdown and may contain model errors.
-- Very large papers may need chunking before LLM analysis.
-- GPU acceleration depends on the installed OCR/model stack and local hardware.
-
-## Recommended next steps
-
-1. Add document chunking for long papers.
-2. Add a structured report schema.
-3. Add page-level metadata and source references.
-4. Add tests with a small benchmark corpus.
-5. Add a FastAPI service or web UI.
-6. Add retrieval/RAG for question answering over processed papers.
