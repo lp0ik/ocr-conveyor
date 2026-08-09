@@ -78,7 +78,7 @@ The Markdown file keeps extracted images as relative references. The JSON file s
 ### 1. Clone
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/scientific-doc-ocr-llm.git
+git clone https://github.com/lp0ik/scientific-doc-ocr-llm.git
 cd scientific-doc-ocr-llm
 ```
 
