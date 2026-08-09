@@ -78,8 +78,8 @@ The Markdown file keeps extracted images as relative references. The JSON file s
 ### 1. Clone
 
 ```bash
-git clone https://github.com/lp0ik/scientific-doc-ocr-llm.git
-cd scientific-doc-ocr-llm
+git clone https://github.com/lp0ik/ocr-conveyor.git
+cd ocr-conveyor
 ```
 
 ### 2. Create virtual environment
@@ -163,7 +163,7 @@ The application does not require an API key when using local Ollama.
 ## Project structure
 
 ```text
-scientific-doc-ocr-llm/
+ocr-conveyor/
 ├── app/
 │   ├── __init__.py
 │   ├── cli.py
